@@ -4,6 +4,9 @@
 
 ## Key pages
 - [This week in Downtown & South Lake Union](https://www.downtownsludispatch.com/this-week/): the dated items for the current week, updated every Thursday
+- [Downtown Seattle road closures this week](https://www.downtownsludispatch.com/road-closures/): planned road, lane, ramp and transit closures, each with its agency notice
+- [Things to do in Downtown Seattle this weekend](https://www.downtownsludispatch.com/this-weekend/): Friday to Sunday, dated and linked to each organizer
+- [What's being built in Downtown Seattle](https://www.downtownsludispatch.com/whats-being-built/): land-use applications, hearings and comment deadlines by street and file number
 - [Downtown & South Lake Union news](https://www.downtownsludispatch.com/news/): every story, newest first
 - [Reader asked](https://www.downtownsludispatch.com/asked/): readers' questions answered from the public record
 - [Standards](https://www.downtownsludispatch.com/standards/): publisher, sources, sponsors, corrections
